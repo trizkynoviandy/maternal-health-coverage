@@ -1,0 +1,12 @@
+model,development_MAE_pp,analysis_status
+Per-profile logit-linear,4.088493561250594,exploratory
+Profile-specific fractional logistic,4.330226597090187,exploratory
+Fractional logistic,4.762731342600107,original
+Logit + CatBoost residual,4.959062587035338,original
+Matched fractional logistic (C=1),5.749182861662599,exploratory
+Ridge trend,5.9091588048808,original
+Persistence,7.271568166825871,original
+Histogram gradient boosting,9.92648932101593,original
+CatBoost,10.792162015439466,original
+Random forest,11.277315263276801,original
+Extra Trees,11.60746202255528,original

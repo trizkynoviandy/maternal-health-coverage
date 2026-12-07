@@ -1,0 +1,15 @@
+survey_year,IndicatorId,Indicator,ByVariableId,ByVariableLabel,SurveyId,n_records
+1991,RH_ANCN_W_N4P,Antenatal visits for pregnancy: 4+ visits,14000,Three years preceding the survey,ID1991DHS,15
+1991,RH_DELP_C_DHF,Place of delivery: Health facility,14000,Three years preceding the survey,ID1991DHS,15
+1994,RH_ANCN_W_N4P,Antenatal visits for pregnancy: 4+ visits,14000,Three years preceding the survey,ID1994DHS,15
+1994,RH_DELP_C_DHF,Place of delivery: Health facility,14000,Three years preceding the survey,ID1994DHS,15
+1997,RH_ANCN_W_N4P,Antenatal visits for pregnancy: 4+ visits,14000,Three years preceding the survey,ID1997DHS,20
+1997,RH_DELP_C_DHF,Place of delivery: Health facility,14000,Three years preceding the survey,ID1997DHS,20
+2003,RH_ANCN_W_N4P,Antenatal visits for pregnancy: 4+ visits,14000,Three years preceding the survey,ID2003DHS,20
+2003,RH_DELP_C_DHF,Place of delivery: Health facility,14000,Three years preceding the survey,ID2003DHS,20
+2007,RH_ANCN_W_N4P,Antenatal visits for pregnancy: 4+ visits,14000,Three years preceding the survey,ID2007DHS,20
+2007,RH_DELP_C_DHF,Place of delivery: Health facility,14000,Three years preceding the survey,ID2007DHS,20
+2012,RH_ANCN_W_N4P,Antenatal visits for pregnancy: 4+ visits,14000,Three years preceding the survey,ID2012DHS,20
+2012,RH_DELP_C_DHF,Place of delivery: Health facility,14000,Three years preceding the survey,ID2012DHS,20
+2017,RH_ANCN_W_N4P,Antenatal visits for pregnancy: 4+ visits,14000,Three years preceding the survey,ID2017DHS,20
+2017,RH_DELP_C_DHF,Place of delivery: Health facility,14000,Three years preceding the survey,ID2017DHS,20

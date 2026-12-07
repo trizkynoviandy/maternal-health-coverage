@@ -1,0 +1,21 @@
+{
+  "source": "DHS Program published aggregate indicator API snapshot from user research results",
+  "source_file": "D:\\Programming\\Code\\Python\\research\\2026\\maternal-health-coverage\\results\\data\\dhs_published_subgroup_data.csv",
+  "snapshot_sha256": "cf585fcc60b772b8a005a699e0962c1ca1aceb23a9ae5f50a6b59117b261bceb",
+  "unit": "published subgroup estimate, not individual",
+  "years": [
+    1991,
+    1994,
+    1997,
+    2003,
+    2007,
+    2012,
+    2017
+  ],
+  "rows": 260,
+  "indicators": [
+    "RH_ANCN_W_N4P",
+    "RH_DELP_C_DHF"
+  ],
+  "warning": "Marginal subgroup estimates overlap; subgroup denominator weights are descriptive proxy weights, not independent binomial likelihood."
+}

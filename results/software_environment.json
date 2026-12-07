@@ -1,0 +1,21 @@
+{
+  "python": "3.10.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "random_seed": 2026,
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.7.2",
+    "catboost": "1.2.8",
+    "shap": "0.49.1",
+    "matplotlib": "3.10.3",
+    "seaborn": "0.13.2",
+    "threadpoolctl": "3.6.0",
+    "ipython": "8.8.0",
+    "jupyter": null,
+    "notebook": "6.5.2",
+    "jupyterlab": null,
+    "ipykernel": "6.20.1"
+  }
+}

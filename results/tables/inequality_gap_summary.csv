@@ -1,0 +1,45 @@
+survey_year,model,mean_gap_error_pp
+2003,CatBoost,25.223612657147886
+2003,Extra Trees,14.281792272168715
+2003,Fractional logistic,27.602914946078442
+2003,Histogram gradient boosting,34.925000000000004
+2003,Logit + CatBoost residual,17.3465136071182
+2003,Matched fractional logistic (C=1),21.72000194187037
+2003,Per-profile logit-linear,11.232950988230904
+2003,Persistence,7.658333333333343
+2003,Profile-specific fractional logistic,21.595646742244625
+2003,Random forest,20.559808637399314
+2003,Ridge trend,12.120359127653119
+2007,CatBoost,17.00910629909625
+2007,Extra Trees,31.15524299056212
+2007,Fractional logistic,11.992359469232875
+2007,Histogram gradient boosting,15.956901097665783
+2007,Logit + CatBoost residual,11.984561827321125
+2007,Matched fractional logistic (C=1),18.47360519928532
+2007,Per-profile logit-linear,6.473857321791418
+2007,Persistence,3.1833333333333305
+2007,Profile-specific fractional logistic,12.113310966718482
+2007,Random forest,28.326438117020317
+2007,Ridge trend,10.087547105009536
+2012,CatBoost,12.629567733813433
+2012,Extra Trees,9.122830670573679
+2012,Fractional logistic,8.18808000666424
+2012,Histogram gradient boosting,12.758756186724687
+2012,Logit + CatBoost residual,7.810211515048143
+2012,Matched fractional logistic (C=1),13.710692364761355
+2012,Per-profile logit-linear,3.249192555318512
+2012,Persistence,4.974999999999999
+2012,Profile-specific fractional logistic,5.828207114032793
+2012,Random forest,14.768191798836753
+2012,Ridge trend,7.925807170131326
+2017,CatBoost,11.449620449503762
+2017,Extra Trees,16.361036703999826
+2017,Fractional logistic,7.967668237671354
+2017,Histogram gradient boosting,8.287584373435145
+2017,Logit + CatBoost residual,7.155157433513124
+2017,Matched fractional logistic (C=1),11.281961229651003
+2017,Per-profile logit-linear,2.8195610317374076
+2017,Persistence,5.458333333333332
+2017,Profile-specific fractional logistic,8.897342168492626
+2017,Random forest,15.688409568207035
+2017,Ridge trend,7.586810733001485

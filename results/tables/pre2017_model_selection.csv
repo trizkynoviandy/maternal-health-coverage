@@ -1,0 +1,9 @@
+model,development_MAE_pp
+Fractional logistic,4.762731342600107
+Logit + CatBoost residual,4.959062587035338
+Ridge trend,5.9091588048808
+Persistence,7.271568166825871
+Histogram gradient boosting,9.92648932101593
+CatBoost,10.792162015439466
+Random forest,11.277315263276801
+Extra Trees,11.60746202255528

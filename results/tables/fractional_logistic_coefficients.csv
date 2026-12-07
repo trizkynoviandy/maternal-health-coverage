@@ -1,0 +1,134 @@
+model,term,coefficient_logit,C,training_end,year_center
+Fractional logistic,Intercept,-0.4409530041611179,3.0,2012,2003.0
+Fractional logistic,outcome=ANC4+,-0.8725624086741701,3.0,2012,2003.0
+Fractional logistic,outcome=Facility delivery,0.8487905921897124,3.0,2012,2003.0
+Fractional logistic,dimension=Birth order,0.19843526659501695,3.0,2012,2003.0
+Fractional logistic,dimension=Education,-0.06900825044065508,3.0,2012,2003.0
+Fractional logistic,dimension=Education (2 groups),-0.07740925863145286,3.0,2012,2003.0
+Fractional logistic,dimension=Mother's age at birth,0.12455842645983994,3.0,2012,2003.0
+Fractional logistic,dimension=Residence,-0.1339142945535516,3.0,2012,2003.0
+Fractional logistic,dimension=Wealth quintile,-0.06643370591364785,3.0,2012,2003.0
+Fractional logistic,profile=Birth order :: 1,-0.47936240280049536,3.0,2012,2003.0
+Fractional logistic,profile=Birth order :: 2-3,-0.2230451373660346,3.0,2012,2003.0
+Fractional logistic,profile=Birth order :: 4-5,0.2489593731767437,3.0,2012,2003.0
+Fractional logistic,profile=Birth order :: 6+,0.6518834335847999,3.0,2012,2003.0
+Fractional logistic,profile=Education (2 groups) :: No education or primary,0.6308784510608793,3.0,2012,2003.0
+Fractional logistic,profile=Education (2 groups) :: Secondary or higher,-0.7082877096923305,3.0,2012,2003.0
+Fractional logistic,profile=Education :: Higher,-1.0765859201294294,3.0,2012,2003.0
+Fractional logistic,profile=Education :: No education,1.049410104479012,3.0,2012,2003.0
+Fractional logistic,profile=Education :: Primary,0.5357320696960655,3.0,2012,2003.0
+Fractional logistic,profile=Education :: Secondary,-0.5775645044863086,3.0,2012,2003.0
+Fractional logistic,profile=Mother's age at birth :: 20-34,-0.1746917922112961,3.0,2012,2003.0
+Fractional logistic,profile=Mother's age at birth :: 35-49,0.1233269341774641,3.0,2012,2003.0
+Fractional logistic,profile=Mother's age at birth :: < 20,0.1759232844936679,3.0,2012,2003.0
+Fractional logistic,profile=Residence :: Rural,0.6221763803827882,3.0,2012,2003.0
+Fractional logistic,profile=Residence :: Urban,-0.7560906749363353,3.0,2012,2003.0
+Fractional logistic,profile=Wealth quintile :: Fourth,-0.4589858304894083,3.0,2012,2003.0
+Fractional logistic,profile=Wealth quintile :: Highest,-1.0370452241033123,3.0,2012,2003.0
+Fractional logistic,profile=Wealth quintile :: Lowest,1.09697683210487,3.0,2012,2003.0
+Fractional logistic,profile=Wealth quintile :: Middle,-0.01966242349295811,3.0,2012,2003.0
+Fractional logistic,profile=Wealth quintile :: Second,0.35228294006715793,3.0,2012,2003.0
+Fractional logistic,year_centered,-0.6247379012305484,3.0,2012,2003.0
+Fractional logistic,year_x_facility,-0.3427618105762285,3.0,2012,2003.0
+Matched fractional logistic (C=1),Intercept,-0.43549869097157173,1.0,2012,2003.0
+Matched fractional logistic (C=1),outcome=ANC4+,-0.8062773989943216,1.0,2012,2003.0
+Matched fractional logistic (C=1),outcome=Facility delivery,0.8052374785279631,1.0,2012,2003.0
+Matched fractional logistic (C=1),dimension=Birth order,0.14919447961144694,1.0,2012,2003.0
+Matched fractional logistic (C=1),dimension=Education,-0.04233254661395108,1.0,2012,2003.0
+Matched fractional logistic (C=1),dimension=Education (2 groups),-0.06790068180758671,1.0,2012,2003.0
+Matched fractional logistic (C=1),dimension=Mother's age at birth,0.09980708650324067,1.0,2012,2003.0
+Matched fractional logistic (C=1),dimension=Residence,-0.11722163925666036,1.0,2012,2003.0
+Matched fractional logistic (C=1),dimension=Wealth quintile,-0.022586618902848257,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Birth order :: 1,-0.36148898085921205,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Birth order :: 2-3,-0.1538549049554725,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Birth order :: 4-5,0.21508615839777487,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Birth order :: 6+,0.4494522070283572,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Education (2 groups) :: No education or primary,0.5146204743171926,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Education (2 groups) :: Secondary or higher,-0.5825211561247793,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Education :: Higher,-0.6165722625827647,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Education :: No education,0.6468332548160429,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Education :: Primary,0.4199568582788449,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Education :: Secondary,-0.49255039712607374,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Mother's age at birth :: 20-34,-0.13196534391057488,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Mother's age at birth :: 35-49,0.09990000287749767,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Mother's age at birth :: < 20,0.13187242753631795,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Residence :: Rural,0.5036732740436834,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Residence :: Urban,-0.6208949133003436,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Wealth quintile :: Fourth,-0.33364417470486435,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Wealth quintile :: Highest,-0.6952332153279918,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Wealth quintile :: Lowest,0.8219876209162155,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Wealth quintile :: Middle,-0.03934636985649732,1.0,2012,2003.0
+Matched fractional logistic (C=1),profile=Wealth quintile :: Second,0.2236495200702907,1.0,2012,2003.0
+Matched fractional logistic (C=1),year_centered,-0.5904831445990876,1.0,2012,2003.0
+Matched fractional logistic (C=1),year_x_facility,-0.3485038901156277,1.0,2012,2003.0
+Profile-specific fractional logistic,Intercept,-0.39059491816516667,3.0,2012,2003.0
+Profile-specific fractional logistic,outcome=ANC4+,-0.906984615435241,3.0,2012,2003.0
+Profile-specific fractional logistic,outcome=Facility delivery,0.8235678946248576,3.0,2012,2003.0
+Profile-specific fractional logistic,dimension=Birth order,0.1764453790217556,3.0,2012,2003.0
+Profile-specific fractional logistic,dimension=Education,-0.08260071728419013,3.0,2012,2003.0
+Profile-specific fractional logistic,dimension=Education (2 groups),-0.06714865814098939,3.0,2012,2003.0
+Profile-specific fractional logistic,dimension=Mother's age at birth,0.09860512614637001,3.0,2012,2003.0
+Profile-specific fractional logistic,dimension=Residence,-0.1379094483391628,3.0,2012,2003.0
+Profile-specific fractional logistic,dimension=Wealth quintile,-0.0708084022141656,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Birth order :: 1,-0.4922049195549389,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Birth order :: 2-3,-0.2378185281469485,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Birth order :: 4-5,0.25393918813432587,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Birth order :: 6+,0.6525296385893183,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Education (2 groups) :: No education or primary,0.6078991663197972,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Education (2 groups) :: Secondary or higher,-0.6750478244607877,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Education :: Higher,-1.0872807470793004,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Education :: No education,0.9956643050399576,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Education :: Primary,0.5398432408746597,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Education :: Secondary,-0.530827516119508,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Mother's age at birth :: 20-34,-0.1919663215475698,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Mother's age at birth :: 35-49,0.11572154317437211,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Mother's age at birth :: < 20,0.17484990451956606,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Residence :: Rural,0.5992295246246903,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Residence :: Urban,-0.7371389729638536,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Wealth quintile :: Fourth,-0.44687870446144873,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Wealth quintile :: Highest,-1.049394251203938,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Wealth quintile :: Lowest,1.0762106372831035,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Wealth quintile :: Middle,-0.009613405026973745,3.0,2012,2003.0
+Profile-specific fractional logistic,profile=Wealth quintile :: Second,0.3588673211950943,3.0,2012,2003.0
+Profile-specific fractional logistic,year_centered,-0.6136303916920078,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_facility,-0.3722587356198178,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Birth order :: 1,-0.08253682616586143,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Birth order :: 2-3,-0.07533816914693445,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Birth order :: 4-5,-0.016033005696521094,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Birth order :: 6+,-0.017844682918196724,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Education (2 groups) :: No education or primary,0.01589883400258698,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Education (2 groups) :: Secondary or higher,0.19141879651930865,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Education :: Higher,0.06273107425773432,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Education :: No education,-0.16128911581029684,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Education :: Primary,0.0534424956736959,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Education :: Secondary,0.21121497894088628,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Mother's age at birth :: 20-34,-0.11835503099422509,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Mother's age at birth :: 35-49,-0.16183372254985157,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Mother's age at birth :: < 20,-0.030301656176045733,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Residence :: Rural,-0.06565787333565402,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Residence :: Urban,0.06702238748030116,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Wealth quintile :: Fourth,-0.03759086791408932,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Wealth quintile :: Highest,0.006741476828860668,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Wealth quintile :: Lowest,0.043345045702670615,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Wealth quintile :: Middle,-0.0570944526220981,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_ANC4+ | Wealth quintile :: Second,-0.06931134214846882,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Birth order :: 1,-0.019995018527249834,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Birth order :: 2-3,-0.05622050222498196,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Birth order :: 4-5,0.05043922967318757,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Birth order :: 6+,-0.01067103944564676,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Education (2 groups) :: No education or primary,-0.04605579291269079,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Education (2 groups) :: Secondary or higher,0.27160424892625046,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Education :: Higher,0.17067124069058043,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Education :: No education,-0.050095491910872605,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Education :: Primary,-0.03565895018787336,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Education :: Secondary,0.2444995036717453,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Mother's age at birth :: 20-34,-0.02944534292879843,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Mother's age at birth :: 35-49,-0.13912535777528828,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Mother's age at birth :: < 20,-0.090659000369109,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Residence :: Rural,-0.1309880208376478,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Residence :: Urban,0.18135298777929953,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Wealth quintile :: Fourth,-0.23340453939556505,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Wealth quintile :: Highest,-0.1419667556033132,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Wealth quintile :: Lowest,0.05635097192909498,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Wealth quintile :: Middle,-0.18408194729709337,3.0,2012,2003.0
+Profile-specific fractional logistic,year_x_outcome_profile_Facility delivery | Wealth quintile :: Second,-0.17880915887384494,3.0,2012,2003.0

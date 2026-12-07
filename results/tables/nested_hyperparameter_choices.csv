@@ -1,0 +1,45 @@
+heldout_year,model,chosen_config,historical_cv_MAE_pp,n_inner_folds
+2003,Persistence,{},,0
+2003,Fractional logistic,"{""C"": 0.3}",,0
+2003,Ridge trend,"{""alpha"": 0.5}",,0
+2003,Random forest,"{""min_samples_leaf"": 2}",,0
+2003,Extra Trees,"{""min_samples_leaf"": 2}",,0
+2003,Histogram gradient boosting,"{""max_leaf_nodes"": 4}",,0
+2003,CatBoost,"{""depth"": 2}",,0
+2003,Logit + CatBoost residual,"{""depth"": 2}",,0
+2003,Matched fractional logistic (C=1),"{""C"": 1.0}",,0
+2003,Profile-specific fractional logistic,"{""C"": 1.0}",,0
+2003,Per-profile logit-linear,{},,0
+2007,Persistence,{},,1
+2007,Fractional logistic,"{""C"": 3.0}",10.78686205487581,1
+2007,Ridge trend,"{""alpha"": 0.5}",11.2427693806324,1
+2007,Random forest,"{""min_samples_leaf"": 2}",14.423767815272448,1
+2007,Extra Trees,"{""min_samples_leaf"": 2}",13.782808355991873,1
+2007,Histogram gradient boosting,"{""max_leaf_nodes"": 8}",15.561762888470964,1
+2007,CatBoost,"{""depth"": 4}",14.625679521098519,1
+2007,Logit + CatBoost residual,"{""depth"": 3}",11.55072118126557,1
+2007,Matched fractional logistic (C=1),"{""C"": 1.0}",,1
+2007,Profile-specific fractional logistic,"{""C"": 3.0}",10.720971358977685,1
+2007,Per-profile logit-linear,{},,1
+2012,Persistence,{},,2
+2012,Fractional logistic,"{""C"": 3.0}",7.742405841433133,2
+2012,Ridge trend,"{""alpha"": 0.5}",8.248768986089413,2
+2012,Random forest,"{""min_samples_leaf"": 2}",12.434920116887263,2
+2012,Extra Trees,"{""min_samples_leaf"": 2}",12.64958074152721,2
+2012,Histogram gradient boosting,"{""max_leaf_nodes"": 8}",11.371633156145236,2
+2012,CatBoost,"{""depth"": 4}",11.34351121920557,2
+2012,Logit + CatBoost residual,"{""depth"": 3}",8.230656897371013,2
+2012,Matched fractional logistic (C=1),"{""C"": 1.0}",,2
+2012,Profile-specific fractional logistic,"{""C"": 3.0}",7.497026822787793,2
+2012,Per-profile logit-linear,{},,2
+2017,Persistence,{},,3
+2017,Fractional logistic,"{""C"": 3.0}",6.770774913358674,3
+2017,Ridge trend,"{""alpha"": 0.5}",7.687028996797999,3
+2017,Random forest,"{""min_samples_leaf"": 2}",12.326132780608683,3
+2017,Extra Trees,"{""min_samples_leaf"": 2}",12.332577467034143,3
+2017,Histogram gradient boosting,"{""max_leaf_nodes"": 8}",11.804913843500941,3
+2017,CatBoost,"{""depth"": 4}",12.070001183992483,3
+2017,Logit + CatBoost residual,"{""depth"": 3}",7.156282118445415,3
+2017,Matched fractional logistic (C=1),"{""C"": 1.0}",,3
+2017,Profile-specific fractional logistic,"{""C"": 3.0}",6.460474851052687,3
+2017,Per-profile logit-linear,{},,3

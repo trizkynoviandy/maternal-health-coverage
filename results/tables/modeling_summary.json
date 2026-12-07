@@ -1,0 +1,56 @@
+{
+  "software_environment_file": "software_environment.json",
+  "requirements_file": "requirements.txt",
+  "hybrid_residual_SHAP_file_exists": true,
+  "research_title": "Temporal Validation and Interpretability of Statistical and Machine Learning Models for Maternal Healthcare Coverage Forecasting in Indonesia",
+  "data_unit": "Published DHS marginal subgroup observations; overlaps across dimensions",
+  "period": [
+    1991,
+    2017
+  ],
+  "n_aggregate_records": 260,
+  "evaluation_years": [
+    2003,
+    2007,
+    2012,
+    2017
+  ],
+  "selection_based_on_years": [
+    2007,
+    2012
+  ],
+  "pre_2017_selected_method": "Fractional logistic",
+  "supplementary_models": [
+    "Matched fractional logistic (C=1)",
+    "Profile-specific fractional logistic",
+    "Per-profile logit-linear"
+  ],
+  "expanded_grid_enabled": true,
+  "report_verification_rows_entered": 6,
+  "final_2017_mae_pp": {
+    "Per-profile logit-linear": 3.221,
+    "Profile-specific fractional logistic": 3.991,
+    "Logit + CatBoost residual": 4.241,
+    "Fractional logistic": 4.507,
+    "Matched fractional logistic (C=1)": 4.676,
+    "Ridge trend": 6.322,
+    "Persistence": 8.231,
+    "Random forest": 9.814,
+    "Extra Trees": 9.842,
+    "Histogram gradient boosting": 10.038,
+    "CatBoost": 11.087
+  },
+  "historical_band_width_pp": 13.83,
+  "band_2017_empirical_coverage": 0.925,
+  "main_figure_count": 6,
+  "bootstrap_note": "Conditional descriptive dimension-block ranges; not survey-design-valid confidence intervals",
+  "flagged_2017": 3,
+  "data_sha256": "cf585fcc60b772b8a005a699e0962c1ca1aceb23a9ae5f50a6b59117b261bceb",
+  "limitations": [
+    "Ecological marginal profiles overlap and are not individual records",
+    "No survey design valid CIs from this data extract",
+    "Historical latest wave is 2017",
+    "SHAP and permutation importance are predictive rather than causal",
+    "Prediction bands are historical residual diagnostics, not distribution-free guarantees"
+  ]
+}

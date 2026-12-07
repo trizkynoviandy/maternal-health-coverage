@@ -1,0 +1,321 @@
+grid,survey_year,baseline,comparator,gain_pp,bootstrap_p025,bootstrap_p975,n_blocks,n_replicates
+original_grid,2003,Fractional logistic,CatBoost,-0.6735344293868728,-2.3561419208127585,0.5504559338246633,5,10000
+original_grid,2003,Fractional logistic,Extra Trees,1.7918399118898591,-0.6353633443001847,3.8993283019820986,5,10000
+original_grid,2003,Fractional logistic,Histogram gradient boosting,-0.2399516985913177,-0.7053210837935335,0.5055766453992909,5,10000
+original_grid,2003,Fractional logistic,Logit + CatBoost residual,3.796813219429481,2.1504483900130467,4.880464144723145,5,10000
+original_grid,2003,Fractional logistic,Matched fractional logistic (C=1),2.8622756573286843,1.9100289609990408,3.5040864203371545,5,10000
+original_grid,2003,Fractional logistic,Per-profile logit-linear,2.8242928426881697,1.994427040364446,3.860683286170204,5,10000
+original_grid,2003,Fractional logistic,Persistence,3.2134262140960885,2.0204387628803673,4.09142540527116,5,10000
+original_grid,2003,Fractional logistic,Profile-specific fractional logistic,2.9699266060159957,2.110008047068817,3.573509283262748,5,10000
+original_grid,2003,Fractional logistic,Random forest,1.1508804526092877,-0.4336371164280912,2.545841760974774,5,10000
+original_grid,2003,Fractional logistic,Ridge trend,4.331878887249335,2.8359865474592603,5.56876185381787,5,10000
+original_grid,2003,Matched fractional logistic (C=1),CatBoost,-3.535810086715557,-4.468902058835731,-2.947154443159585,5,10000
+original_grid,2003,Matched fractional logistic (C=1),Extra Trees,-1.0704357454388251,-3.3385333758690035,0.6774676305111065,5,10000
+original_grid,2003,Matched fractional logistic (C=1),Fractional logistic,-2.8622756573286843,-3.5040864203371545,-1.9100289609990408,5,10000
+original_grid,2003,Matched fractional logistic (C=1),Histogram gradient boosting,-3.102227355920002,-3.816176169091934,-2.00194104715529,5,10000
+original_grid,2003,Matched fractional logistic (C=1),Logit + CatBoost residual,0.9345375621007967,0.09920442945562158,1.4684146553094486,5,10000
+original_grid,2003,Matched fractional logistic (C=1),Per-profile logit-linear,-0.03798281464051456,-1.297049140397771,1.732351127012418,5,10000
+original_grid,2003,Matched fractional logistic (C=1),Persistence,0.35115055676740425,-0.26812866421155057,0.8327443721746715,5,10000
+original_grid,2003,Matched fractional logistic (C=1),Profile-specific fractional logistic,0.1076509486873114,0.01699984602016613,0.19990012026645942,5,10000
+original_grid,2003,Matched fractional logistic (C=1),Random forest,-1.7113952047193965,-3.0320297492649377,-0.7280576016672455,5,10000
+original_grid,2003,Matched fractional logistic (C=1),Ridge trend,1.4696032299206507,-0.28081751096502044,2.831662859439101,5,10000
+original_grid,2003,Per-profile logit-linear,CatBoost,-3.4978272720750425,-6.284365838068656,-1.65658134611472,5,10000
+original_grid,2003,Per-profile logit-linear,Extra Trees,-1.0324529307983106,-3.9675766495357756,1.6997851445455847,5,10000
+original_grid,2003,Per-profile logit-linear,Fractional logistic,-2.8242928426881697,-3.860683286170204,-1.994427040364446,5,10000
+original_grid,2003,Per-profile logit-linear,Histogram gradient boosting,-3.0642445412794874,-4.237431896837883,-2.0202065916485186,5,10000
+original_grid,2003,Per-profile logit-linear,Logit + CatBoost residual,0.9725203767413113,-1.574734955643958,2.623520816521159,5,10000
+original_grid,2003,Per-profile logit-linear,Matched fractional logistic (C=1),0.03798281464051456,-1.732351127012418,1.297049140397771,5,10000
+original_grid,2003,Per-profile logit-linear,Persistence,0.3891333714079188,-1.5211920732963513,2.0095424468467957,5,10000
+original_grid,2003,Per-profile logit-linear,Profile-specific fractional logistic,0.14563376332782596,-1.5478183300966606,1.347146772208875,5,10000
+original_grid,2003,Per-profile logit-linear,Random forest,-1.673412390078882,-3.9278539500306646,0.367379931600917,5,10000
+original_grid,2003,Per-profile logit-linear,Ridge trend,1.5075860445611653,-0.5189883905733144,2.8444742278397097,5,10000
+original_grid,2003,Profile-specific fractional logistic,CatBoost,-3.6434610354028685,-4.64381677146654,-2.9918787691700963,5,10000
+original_grid,2003,Profile-specific fractional logistic,Extra Trees,-1.1780866941261365,-3.483802979924164,0.6519056639263745,5,10000
+original_grid,2003,Profile-specific fractional logistic,Fractional logistic,-2.9699266060159957,-3.573509283262748,-2.110008047068817,5,10000
+original_grid,2003,Profile-specific fractional logistic,Histogram gradient boosting,-3.2098783046073134,-3.910429710933373,-2.201841167421751,5,10000
+original_grid,2003,Profile-specific fractional logistic,Logit + CatBoost residual,0.8268866134134853,-0.10069569081083962,1.4197218846817385,5,10000
+original_grid,2003,Profile-specific fractional logistic,Matched fractional logistic (C=1),-0.1076509486873114,-0.19990012026645942,-0.01699984602016613,5,10000
+original_grid,2003,Profile-specific fractional logistic,Per-profile logit-linear,-0.14563376332782596,-1.347146772208875,1.5478183300966606,5,10000
+original_grid,2003,Profile-specific fractional logistic,Persistence,0.24349960808009286,-0.4247374060954776,0.8016837956926963,5,10000
+original_grid,2003,Profile-specific fractional logistic,Random forest,-1.819046153406708,-3.177299353320098,-0.7816555953456099,5,10000
+original_grid,2003,Profile-specific fractional logistic,Ridge trend,1.3619522812333393,-0.39240736368537554,2.6657061229429626,5,10000
+original_grid,2007,Fractional logistic,CatBoost,-3.3633932893221683,-5.184589993977988,-1.6164423790578617,5,10000
+original_grid,2007,Fractional logistic,Extra Trees,-6.818403499072094,-8.388173460466554,-4.375188047239893,5,10000
+original_grid,2007,Fractional logistic,Histogram gradient boosting,-2.483553795829054,-7.70331031404866,1.541665216255414,5,10000
+original_grid,2007,Fractional logistic,Logit + CatBoost residual,-0.21264298548600014,-0.8400390696692437,0.35005204834229087,5,10000
+original_grid,2007,Fractional logistic,Matched fractional logistic (C=1),-0.9427209602787494,-2.570963922979878,0.3049524785786879,5,10000
+original_grid,2007,Fractional logistic,Per-profile logit-linear,0.05666571090948658,-0.7171520725094096,0.6704013502067188,5,10000
+original_grid,2007,Fractional logistic,Persistence,0.9536046553166098,-0.8097028768151362,2.0895180090315533,5,10000
+original_grid,2007,Fractional logistic,Profile-specific fractional logistic,0.4248673413925541,-0.3978490052882302,0.9100777799143964,5,10000
+original_grid,2007,Fractional logistic,Random forest,-5.748122790511623,-7.171408298236855,-3.9152242367286774,5,10000
+original_grid,2007,Fractional logistic,Ridge trend,-0.5568189635559726,-1.514179016676005,0.10738083056053682,5,10000
+original_grid,2007,Matched fractional logistic (C=1),CatBoost,-2.420672329043419,-4.655820363499064,-0.9220535353106536,5,10000
+original_grid,2007,Matched fractional logistic (C=1),Extra Trees,-5.8756825387933445,-7.652776619328262,-3.7225102717791403,5,10000
+original_grid,2007,Matched fractional logistic (C=1),Fractional logistic,0.9427209602787494,-0.3049524785786879,2.570963922979878,5,10000
+original_grid,2007,Matched fractional logistic (C=1),Histogram gradient boosting,-1.5408328355503045,-5.124350836634825,1.4510328866591227,5,10000
+original_grid,2007,Matched fractional logistic (C=1),Logit + CatBoost residual,0.7300779747927493,-0.12318512398081172,1.9720264981608322,5,10000
+original_grid,2007,Matched fractional logistic (C=1),Per-profile logit-linear,0.999386671188236,-0.15310901981380365,2.2035758826707283,5,10000
+original_grid,2007,Matched fractional logistic (C=1),Persistence,1.8963256155953592,-0.4845800723157785,3.9166932653437323,5,10000
+original_grid,2007,Matched fractional logistic (C=1),Profile-specific fractional logistic,1.3675883016713035,-0.2325870025986676,3.291959221651716,5,10000
+original_grid,2007,Matched fractional logistic (C=1),Random forest,-4.805401830232873,-5.973003206952608,-3.4864714395840206,5,10000
+original_grid,2007,Matched fractional logistic (C=1),Ridge trend,0.3859019967227768,-1.1926174051275655,2.554923882646956,5,10000
+original_grid,2007,Per-profile logit-linear,CatBoost,-3.420059000231655,-4.959493176744748,-2.230950272525832,5,10000
+original_grid,2007,Per-profile logit-linear,Extra Trees,-6.87506920998158,-8.488081577903163,-4.284879548782329,5,10000
+original_grid,2007,Per-profile logit-linear,Fractional logistic,-0.05666571090948658,-0.6704013502067188,0.7171520725094096,5,10000
+original_grid,2007,Per-profile logit-linear,Histogram gradient boosting,-2.5402195067385405,-7.429759519738897,0.8868196841738447,5,10000
+original_grid,2007,Per-profile logit-linear,Logit + CatBoost residual,-0.2693086963954867,-0.5338775410703924,0.2483518467297925,5,10000
+original_grid,2007,Per-profile logit-linear,Matched fractional logistic (C=1),-0.999386671188236,-2.2035758826707283,0.15310901981380365,5,10000
+original_grid,2007,Per-profile logit-linear,Persistence,0.8969389444071232,-0.33147105250197484,1.7383392558889645,5,10000
+original_grid,2007,Per-profile logit-linear,Profile-specific fractional logistic,0.36820163048306753,-0.19991472054644888,1.0439005177243983,5,10000
+original_grid,2007,Per-profile logit-linear,Random forest,-5.804788501421109,-6.942531316093053,-3.8395061062512488,5,10000
+original_grid,2007,Per-profile logit-linear,Ridge trend,-0.6134846744654592,-1.1616218194729973,0.2943981726770888,5,10000
+original_grid,2007,Profile-specific fractional logistic,CatBoost,-3.7882606307147224,-5.5343233212152345,-2.230511921946947,5,10000
+original_grid,2007,Profile-specific fractional logistic,Extra Trees,-7.243270840464648,-8.862362991771658,-4.3841236804999735,5,10000
+original_grid,2007,Profile-specific fractional logistic,Fractional logistic,-0.4248673413925541,-0.9100777799143964,0.3978490052882302,5,10000
+original_grid,2007,Profile-specific fractional logistic,Histogram gradient boosting,-2.908421137221608,-8.51034569746627,0.971102771939564,5,10000
+original_grid,2007,Profile-specific fractional logistic,Logit + CatBoost residual,-0.6375103268785542,-1.3530339897215846,0.13665040603305423,5,10000
+original_grid,2007,Profile-specific fractional logistic,Matched fractional logistic (C=1),-1.3675883016713035,-3.291959221651716,0.2325870025986676,5,10000
+original_grid,2007,Profile-specific fractional logistic,Per-profile logit-linear,-0.36820163048306753,-1.0439005177243983,0.19991472054644888,5,10000
+original_grid,2007,Profile-specific fractional logistic,Persistence,0.5287373139240557,-0.516906377512496,1.2888192647990842,5,10000
+original_grid,2007,Profile-specific fractional logistic,Random forest,-6.172990131904177,-7.87700378566467,-4.108664579618795,5,10000
+original_grid,2007,Profile-specific fractional logistic,Ridge trend,-0.9816863049485267,-1.310024051328945,-0.7289788093988827,5,10000
+original_grid,2012,Fractional logistic,CatBoost,-8.695468056356546,-9.541930612483611,-8.176906964952558,5,10000
+original_grid,2012,Fractional logistic,Extra Trees,-6.871057860838255,-7.075673295429306,-6.566877437317741,5,10000
+original_grid,2012,Fractional logistic,Histogram gradient boosting,-7.843962161002593,-10.854011378593679,-5.748399516935844,5,10000
+original_grid,2012,Fractional logistic,Logit + CatBoost residual,-0.1800195033844636,-0.5448675215727485,0.09278036637188158,5,10000
+original_grid,2012,Fractional logistic,Matched fractional logistic (C=1),-1.030182077846236,-1.8749233430160617,-0.3505533769468565,5,10000
+original_grid,2012,Fractional logistic,Per-profile logit-linear,1.291809851789537,-0.7911952301913137,3.9757734943812624,5,10000
+original_grid,2012,Fractional logistic,Persistence,-5.971278303768144,-6.396523629934226,-5.602820730956243,5,10000
+original_grid,2012,Fractional logistic,Profile-specific fractional logistic,0.44014214962728637,-0.33604437944288224,1.6293946053879358,5,10000
+original_grid,2012,Fractional logistic,Random forest,-7.281045050841768,-7.693982073803016,-6.7507228870753275,5,10000
+original_grid,2012,Fractional logistic,Ridge trend,-1.7360359610054141,-2.5305194678044307,-0.9239795574947918,5,10000
+original_grid,2012,Matched fractional logistic (C=1),CatBoost,-7.665285978510309,-8.798412183579032,-6.644103282102484,5,10000
+original_grid,2012,Matched fractional logistic (C=1),Extra Trees,-5.840875782992019,-6.577234915933612,-5.008047288909881,5,10000
+original_grid,2012,Matched fractional logistic (C=1),Fractional logistic,1.030182077846236,0.3505533769468565,1.8749233430160617,5,10000
+original_grid,2012,Matched fractional logistic (C=1),Histogram gradient boosting,-6.813780083156357,-9.056222589364134,-5.163628601932779,5,10000
+original_grid,2012,Matched fractional logistic (C=1),Logit + CatBoost residual,0.8501625744617725,0.22090823645560587,1.5892109573654416,5,10000
+original_grid,2012,Matched fractional logistic (C=1),Per-profile logit-linear,2.321991929635773,-0.17457132828852906,5.709083065918154,5,10000
+original_grid,2012,Matched fractional logistic (C=1),Persistence,-4.941096225921908,-5.871954585648515,-3.824910343467093,5,10000
+original_grid,2012,Matched fractional logistic (C=1),Profile-specific fractional logistic,1.4703242274735224,0.3174300686041356,2.7164576521048955,5,10000
+original_grid,2012,Matched fractional logistic (C=1),Random forest,-6.250862972995532,-7.1404467433709335,-4.921813545069433,5,10000
+original_grid,2012,Matched fractional logistic (C=1),Ridge trend,-0.7058538831591781,-2.0941780319495855,0.7813397845483872,5,10000
+original_grid,2012,Per-profile logit-linear,CatBoost,-9.987277908146082,-12.619431742730573,-7.623493352849416,5,10000
+original_grid,2012,Per-profile logit-linear,Extra Trees,-8.162867712627792,-10.70709661973671,-6.250123257102027,5,10000
+original_grid,2012,Per-profile logit-linear,Fractional logistic,-1.291809851789537,-3.9757734943812624,0.7911952301913137,5,10000
+original_grid,2012,Per-profile logit-linear,Histogram gradient boosting,-9.13577201279213,-14.59144571750629,-4.949782000582024,5,10000
+original_grid,2012,Per-profile logit-linear,Logit + CatBoost residual,-1.4718293551740005,-4.179185279625562,0.6860678733931032,5,10000
+original_grid,2012,Per-profile logit-linear,Matched fractional logistic (C=1),-2.321991929635773,-5.709083065918154,0.17457132828852906,5,10000
+original_grid,2012,Per-profile logit-linear,Persistence,-7.26308815555768,-9.657263959328393,-5.5052613029745565,5,10000
+original_grid,2012,Per-profile logit-linear,Profile-specific fractional logistic,-0.8516677021622505,-3.366956033779402,0.6738067135658841,5,10000
+original_grid,2012,Per-profile logit-linear,Random forest,-8.572854902631304,-10.680094629525787,-6.942955864913218,5,10000
+original_grid,2012,Per-profile logit-linear,Ridge trend,-3.027845812794951,-4.963767780166915,-1.426499340292363,5,10000
+original_grid,2012,Profile-specific fractional logistic,CatBoost,-9.13561020598383,-11.171325217871548,-7.897702743019869,5,10000
+original_grid,2012,Profile-specific fractional logistic,Extra Trees,-7.311200010465542,-8.196272042705676,-6.719796159572774,5,10000
+original_grid,2012,Profile-specific fractional logistic,Fractional logistic,-0.44014214962728637,-1.6293946053879358,0.33604437944288224,5,10000
+original_grid,2012,Profile-specific fractional logistic,Histogram gradient boosting,-8.284104310629878,-11.543774531012094,-5.650829376807303,5,10000
+original_grid,2012,Profile-specific fractional logistic,Logit + CatBoost residual,-0.62016165301175,-2.091196560969503,0.4025477380435336,5,10000
+original_grid,2012,Profile-specific fractional logistic,Matched fractional logistic (C=1),-1.4703242274735224,-2.7164576521048955,-0.3174300686041356,5,10000
+original_grid,2012,Profile-specific fractional logistic,Per-profile logit-linear,0.8516677021622505,-0.6738067135658841,3.366956033779402,5,10000
+original_grid,2012,Profile-specific fractional logistic,Persistence,-6.41142045339543,-7.280142286195589,-5.8831553309282905,5,10000
+original_grid,2012,Profile-specific fractional logistic,Random forest,-7.721187200469054,-8.905136970184145,-7.001233647468665,5,10000
+original_grid,2012,Profile-specific fractional logistic,Ridge trend,-2.1761781106327005,-3.2530282027765733,-1.4602949838827328,5,10000
+original_grid,2017,Fractional logistic,CatBoost,-6.580784842376149,-7.426681311528493,-5.777919946460116,5,10000
+original_grid,2017,Fractional logistic,Extra Trees,-5.335084136736123,-6.303609179645243,-4.208506356614115,5,10000
+original_grid,2017,Fractional logistic,Histogram gradient boosting,-5.531076978949807,-6.025878471560011,-5.130530851210122,5,10000
+original_grid,2017,Fractional logistic,Logit + CatBoost residual,0.26521756130220364,-0.03623544818066016,0.5984115880651748,5,10000
+original_grid,2017,Fractional logistic,Matched fractional logistic (C=1),-0.16958734407838705,-0.5344508346191386,0.12491129463577888,5,10000
+original_grid,2017,Fractional logistic,Per-profile logit-linear,1.2857867024768712,-0.4487134817975411,3.157320577504749,5,10000
+original_grid,2017,Fractional logistic,Persistence,-3.7238430588405933,-4.2787675210062766,-3.1472678010955146,5,10000
+original_grid,2017,Fractional logistic,Profile-specific fractional logistic,0.5156788000544026,-0.2828090531287031,1.2778693757692672,5,10000
+original_grid,2017,Fractional logistic,Random forest,-5.30736157326395,-6.294581431283811,-4.234145967220787,5,10000
+original_grid,2017,Fractional logistic,Ridge trend,-1.8153878881146133,-2.1537066390492297,-1.373455634425004,5,10000
+original_grid,2017,Matched fractional logistic (C=1),CatBoost,-6.411197498297762,-7.1474334906707675,-5.69338771264067,5,10000
+original_grid,2017,Matched fractional logistic (C=1),Extra Trees,-5.165496792657736,-6.119333997971175,-3.9805916914024655,5,10000
+original_grid,2017,Matched fractional logistic (C=1),Fractional logistic,0.16958734407838705,-0.12491129463577888,0.5344508346191347,5,10000
+original_grid,2017,Matched fractional logistic (C=1),Histogram gradient boosting,-5.36148963487142,-6.139300474107242,-4.713811065651551,5,10000
+original_grid,2017,Matched fractional logistic (C=1),Logit + CatBoost residual,0.4348049053805907,0.13275995554961684,0.7928784029179097,5,10000
+original_grid,2017,Matched fractional logistic (C=1),Per-profile logit-linear,1.4553740465552583,-0.22206959111509228,3.133456971980424,5,10000
+original_grid,2017,Matched fractional logistic (C=1),Persistence,-3.5542557147622063,-4.179394583725118,-2.8088756773134573,5,10000
+original_grid,2017,Matched fractional logistic (C=1),Profile-specific fractional logistic,0.6852661441327896,-0.14293381659125437,1.4886710295709724,5,10000
+original_grid,2017,Matched fractional logistic (C=1),Random forest,-5.137774229185563,-6.0692211506796205,-4.25336459595385,5,10000
+original_grid,2017,Matched fractional logistic (C=1),Ridge trend,-1.6458005440362262,-2.1705930176448156,-0.8511268588914431,5,10000
+original_grid,2017,Per-profile logit-linear,CatBoost,-7.86657154485302,-10.360376783733827,-5.504487124259503,5,10000
+original_grid,2017,Per-profile logit-linear,Extra Trees,-6.620870839212994,-8.049915958014658,-5.7423488938059,5,10000
+original_grid,2017,Per-profile logit-linear,Fractional logistic,-1.2857867024768712,-3.157320577504749,0.4487134817975411,5,10000
+original_grid,2017,Per-profile logit-linear,Histogram gradient boosting,-6.816863681426678,-8.96720077529869,-4.878372190457307,5,10000
+original_grid,2017,Per-profile logit-linear,Logit + CatBoost residual,-1.0205691411746676,-2.543118871995604,0.4525124292148761,5,10000
+original_grid,2017,Per-profile logit-linear,Matched fractional logistic (C=1),-1.4553740465552583,-3.133456971980424,0.22206959111509228,5,10000
+original_grid,2017,Per-profile logit-linear,Persistence,-5.0096297613174645,-6.458479365623457,-3.8400712412655276,5,10000
+original_grid,2017,Per-profile logit-linear,Profile-specific fractional logistic,-0.7701079024224686,-1.9009582667734648,0.1659044286688376,5,10000
+original_grid,2017,Per-profile logit-linear,Random forest,-6.5931482757408215,-7.426787431825015,-5.760761881084626,5,10000
+original_grid,2017,Per-profile logit-linear,Ridge trend,-3.1011745905914845,-4.7870837891279585,-1.603120981965211,5,10000
+original_grid,2017,Profile-specific fractional logistic,CatBoost,-7.096463642430551,-8.524283267671748,-5.550453896049414,5,10000
+original_grid,2017,Profile-specific fractional logistic,Extra Trees,-5.850762936790526,-6.243310371453303,-5.210730030008421,5,10000
+original_grid,2017,Profile-specific fractional logistic,Fractional logistic,-0.5156788000544026,-1.2778693757692672,0.2828090531287031,5,10000
+original_grid,2017,Profile-specific fractional logistic,Histogram gradient boosting,-6.04675577900421,-7.191885955065323,-4.984170392692794,5,10000
+original_grid,2017,Profile-specific fractional logistic,Logit + CatBoost residual,-0.25046123875219894,-0.7496063038543896,0.25386939554084664,5,10000
+original_grid,2017,Profile-specific fractional logistic,Matched fractional logistic (C=1),-0.6852661441327896,-1.4886710295709724,0.14293381659125437,5,10000
+original_grid,2017,Profile-specific fractional logistic,Per-profile logit-linear,0.7701079024224686,-0.1659044286688376,1.9009582667734648,5,10000
+original_grid,2017,Profile-specific fractional logistic,Persistence,-4.239521858894996,-4.562772059758693,-3.97721569734786,5,10000
+original_grid,2017,Profile-specific fractional logistic,Random forest,-5.823040373318353,-6.277991334281763,-5.422645505596729,5,10000
+original_grid,2017,Profile-specific fractional logistic,Ridge trend,-2.331066688169016,-3.002284043549566,-1.763415036777336,5,10000
+expanded_grid,2003,Fractional logistic,CatBoost,-0.6735344293868728,-2.2859244177076867,0.5504559338246633,5,10000
+expanded_grid,2003,Fractional logistic,Extra Trees,1.7918399118898591,-0.6353633443001847,3.8993283019820986,5,10000
+expanded_grid,2003,Fractional logistic,Histogram gradient boosting,-0.2399516985913177,-0.7339351517994004,0.5055766453992909,5,10000
+expanded_grid,2003,Fractional logistic,Logit + CatBoost residual,3.796813219429481,2.1504483900130467,4.880464144723145,5,10000
+expanded_grid,2003,Fractional logistic,Matched fractional logistic (C=1),2.8622756573286843,1.9100289609990408,3.5040864203371545,5,10000
+expanded_grid,2003,Fractional logistic,Per-profile logit-linear,2.8242928426881697,2.0080602881403795,3.8106347342627878,5,10000
+expanded_grid,2003,Fractional logistic,Persistence,3.2134262140960885,1.9229653332984853,4.032357604094203,5,10000
+expanded_grid,2003,Fractional logistic,Profile-specific fractional logistic,2.9699266060159957,2.110008047068817,3.573509283262748,5,10000
+expanded_grid,2003,Fractional logistic,Random forest,1.1508804526092877,-0.4336371164280912,2.545841760974776,5,10000
+expanded_grid,2003,Fractional logistic,Ridge trend,4.331878887249335,2.8359865474592603,5.6249271738670465,5,10000
+expanded_grid,2003,Matched fractional logistic (C=1),CatBoost,-3.535810086715557,-4.404157104333295,-2.9238997979635766,5,10000
+expanded_grid,2003,Matched fractional logistic (C=1),Extra Trees,-1.0704357454388251,-3.338533375869,0.6463834541579185,5,10000
+expanded_grid,2003,Matched fractional logistic (C=1),Fractional logistic,-2.8622756573286843,-3.5040864203371545,-1.9100289609990408,5,10000
+expanded_grid,2003,Matched fractional logistic (C=1),Histogram gradient boosting,-3.102227355920002,-3.816176169091934,-2.00194104715529,5,10000
+expanded_grid,2003,Matched fractional logistic (C=1),Logit + CatBoost residual,0.9345375621007967,0.09920442945562158,1.4684146553094486,5,10000
+expanded_grid,2003,Matched fractional logistic (C=1),Per-profile logit-linear,-0.03798281464051456,-1.297049140397771,1.6739393850995814,5,10000
+expanded_grid,2003,Matched fractional logistic (C=1),Persistence,0.35115055676740425,-0.2681286642115488,0.8124117392390051,5,10000
+expanded_grid,2003,Matched fractional logistic (C=1),Profile-specific fractional logistic,0.1076509486873114,0.01727381435028086,0.19990012026645942,5,10000
+expanded_grid,2003,Matched fractional logistic (C=1),Random forest,-1.7113952047193965,-3.0320297492649377,-0.7280576016672455,5,10000
+expanded_grid,2003,Matched fractional logistic (C=1),Ridge trend,1.4696032299206507,-0.3820812557867157,2.831662859439101,5,10000
+expanded_grid,2003,Per-profile logit-linear,CatBoost,-3.4978272720750425,-5.923362045822893,-1.65658134611472,5,10000
+expanded_grid,2003,Per-profile logit-linear,Extra Trees,-1.0324529307983106,-3.9675766495357756,1.6997851445455847,5,10000
+expanded_grid,2003,Per-profile logit-linear,Fractional logistic,-2.8242928426881697,-3.8106347342627878,-2.0080602881403795,5,10000
+expanded_grid,2003,Per-profile logit-linear,Histogram gradient boosting,-3.0642445412794874,-4.237431896837878,-2.020206591648517,5,10000
+expanded_grid,2003,Per-profile logit-linear,Logit + CatBoost residual,0.9725203767413113,-1.574734955643958,2.623520816521159,5,10000
+expanded_grid,2003,Per-profile logit-linear,Matched fractional logistic (C=1),0.03798281464051456,-1.6739393850995814,1.297049140397771,5,10000
+expanded_grid,2003,Per-profile logit-linear,Persistence,0.3891333714079188,-1.5211920732963513,1.894890374089,5,10000
+expanded_grid,2003,Per-profile logit-linear,Profile-specific fractional logistic,0.14563376332782596,-1.4740392648331202,1.347146772208875,5,10000
+expanded_grid,2003,Per-profile logit-linear,Random forest,-1.673412390078882,-3.927853950030663,0.367379931600917,5,10000
+expanded_grid,2003,Per-profile logit-linear,Ridge trend,1.5075860445611653,-0.5189883905733144,2.844474227839706,5,10000
+expanded_grid,2003,Profile-specific fractional logistic,CatBoost,-3.6434610354028685,-4.57216099601248,-2.9918787691700963,5,10000
+expanded_grid,2003,Profile-specific fractional logistic,Extra Trees,-1.1780866941261365,-3.4838029799241603,0.6287900769165198,5,10000
+expanded_grid,2003,Profile-specific fractional logistic,Fractional logistic,-2.9699266060159957,-3.573509283262748,-2.110008047068817,5,10000
+expanded_grid,2003,Profile-specific fractional logistic,Histogram gradient boosting,-3.2098783046073134,-3.910429710933373,-2.201841167421751,5,10000
+expanded_grid,2003,Profile-specific fractional logistic,Logit + CatBoost residual,0.8268866134134853,-0.10069569081083962,1.4197218846817385,5,10000
+expanded_grid,2003,Profile-specific fractional logistic,Matched fractional logistic (C=1),-0.1076509486873114,-0.19990012026645942,-0.01727381435028086,5,10000
+expanded_grid,2003,Profile-specific fractional logistic,Per-profile logit-linear,-0.14563376332782596,-1.347146772208875,1.4740392648331202,5,10000
+expanded_grid,2003,Profile-specific fractional logistic,Persistence,0.24349960808009286,-0.4247374060954776,0.7892708436011979,5,10000
+expanded_grid,2003,Profile-specific fractional logistic,Random forest,-1.819046153406708,-3.177299353320098,-0.7816555953456081,5,10000
+expanded_grid,2003,Profile-specific fractional logistic,Ridge trend,1.3619522812333393,-0.4338056912578061,2.6657061229429626,5,10000
+expanded_grid,2007,Fractional logistic,CatBoost,-2.343075924043048,-3.9062286401758834,-0.5435987762694676,5,10000
+expanded_grid,2007,Fractional logistic,Extra Trees,-7.053034018631209,-9.178124881193526,-3.9072323333413914,5,10000
+expanded_grid,2007,Fractional logistic,Histogram gradient boosting,-2.7622772295157327,-8.544308241301259,1.2467493597653565,5,10000
+expanded_grid,2007,Fractional logistic,Logit + CatBoost residual,-0.012041135807735692,-0.714905585536858,0.8002343630150435,5,10000
+expanded_grid,2007,Fractional logistic,Matched fractional logistic (C=1),-1.183209998904954,-3.522418494066886,0.8017282613745031,5,10000
+expanded_grid,2007,Fractional logistic,Per-profile logit-linear,-0.18382332771671805,-1.365728007218057,0.8723212650356982,5,10000
+expanded_grid,2007,Fractional logistic,Persistence,0.7131156166904051,-0.8714376674456252,1.8075077968962252,5,10000
+expanded_grid,2007,Fractional logistic,Profile-specific fractional logistic,0.6412081618624068,-0.4485766651551115,1.2307974886743493,5,10000
+expanded_grid,2007,Fractional logistic,Random forest,-6.084342722990021,-8.200081567691004,-3.388931670060641,5,10000
+expanded_grid,2007,Fractional logistic,Ridge trend,-1.0067049971393578,-1.9399501594689075,-0.0709401295876102,5,10000
+expanded_grid,2007,Matched fractional logistic (C=1),CatBoost,-1.159865925138094,-3.908984972849632,0.5787422687597319,5,10000
+expanded_grid,2007,Matched fractional logistic (C=1),Extra Trees,-5.869824019726255,-7.651236641837321,-3.7011575945057364,5,10000
+expanded_grid,2007,Matched fractional logistic (C=1),Fractional logistic,1.183209998904954,-0.8017282613745031,3.522418494066886,5,10000
+expanded_grid,2007,Matched fractional logistic (C=1),Histogram gradient boosting,-1.5790672306107787,-4.910635338308655,1.238608124630066,5,10000
+expanded_grid,2007,Matched fractional logistic (C=1),Logit + CatBoost residual,1.1711688630972183,-0.12039957752751551,3.1253713090680515,5,10000
+expanded_grid,2007,Matched fractional logistic (C=1),Per-profile logit-linear,0.999386671188236,-0.15310901981380276,2.2035758826707283,5,10000
+expanded_grid,2007,Matched fractional logistic (C=1),Persistence,1.8963256155953592,-0.32747751709942374,3.9166932653437314,5,10000
+expanded_grid,2007,Matched fractional logistic (C=1),Profile-specific fractional logistic,1.8244181607673609,-0.632338036441447,4.540758923964024,5,10000
+expanded_grid,2007,Matched fractional logistic (C=1),Random forest,-4.901132724085067,-6.1812624534494605,-3.431916034955896,5,10000
+expanded_grid,2007,Matched fractional logistic (C=1),Ridge trend,0.17650500176559625,-1.303381883956365,2.127037035843885,5,10000
+expanded_grid,2007,Per-profile logit-linear,CatBoost,-2.15925259632633,-4.07431889041869,-0.8546418107234368,5,10000
+expanded_grid,2007,Per-profile logit-linear,Extra Trees,-6.869210690914491,-8.494352890377208,-4.366012089630681,5,10000
+expanded_grid,2007,Per-profile logit-linear,Fractional logistic,0.18382332771671805,-0.8723212650356982,1.365728007218057,5,10000
+expanded_grid,2007,Per-profile logit-linear,Histogram gradient boosting,-2.5784539017990147,-7.213055360336053,0.7166049732592041,5,10000
+expanded_grid,2007,Per-profile logit-linear,Logit + CatBoost residual,0.17178219190898236,-0.45246937470788584,0.875736458503809,5,10000
+expanded_grid,2007,Per-profile logit-linear,Matched fractional logistic (C=1),-0.999386671188236,-2.2035758826707283,0.15310901981380276,5,10000
+expanded_grid,2007,Per-profile logit-linear,Persistence,0.8969389444071232,-0.2907794611187704,1.7383392558889645,5,10000
+expanded_grid,2007,Per-profile logit-linear,Profile-specific fractional logistic,0.8250314895791249,-0.4792290166276434,2.330684332823093,5,10000
+expanded_grid,2007,Per-profile logit-linear,Random forest,-5.900519395273303,-7.1160906333816225,-3.9626241844752874,5,10000
+expanded_grid,2007,Per-profile logit-linear,Ridge trend,-0.8228816694226397,-1.4738334236160853,-0.07752538846731039,5,10000
+expanded_grid,2007,Profile-specific fractional logistic,CatBoost,-2.984284085905455,-4.787112816300552,-1.2170086328625143,5,10000
+expanded_grid,2007,Profile-specific fractional logistic,Extra Trees,-7.694242180493616,-9.96874155910028,-4.097762198585103,5,10000
+expanded_grid,2007,Profile-specific fractional logistic,Fractional logistic,-0.6412081618624068,-1.2307974886743493,0.4485766651551115,5,10000
+expanded_grid,2007,Profile-specific fractional logistic,Histogram gradient boosting,-3.4034853913781395,-9.543739693159145,0.4046196176542476,5,10000
+expanded_grid,2007,Profile-specific fractional logistic,Logit + CatBoost residual,-0.6532492976701425,-1.623085389399714,0.7675356536953015,5,10000
+expanded_grid,2007,Profile-specific fractional logistic,Matched fractional logistic (C=1),-1.8244181607673609,-4.540758923964024,0.632338036441447,5,10000
+expanded_grid,2007,Profile-specific fractional logistic,Per-profile logit-linear,-0.8250314895791249,-2.330684332823093,0.4792290166276434,5,10000
+expanded_grid,2007,Profile-specific fractional logistic,Persistence,0.07190745482799832,-0.7541923078760804,0.8431783483287498,5,10000
+expanded_grid,2007,Profile-specific fractional logistic,Random forest,-6.725550884852428,-9.090038514864773,-3.7241117637071657,5,10000
+expanded_grid,2007,Profile-specific fractional logistic,Ridge trend,-1.6479131590017646,-2.5226162999383757,-0.4197873757337174,5,10000
+expanded_grid,2012,Fractional logistic,CatBoost,-8.53967213189754,-9.533353235207386,-7.794697362468403,5,10000
+expanded_grid,2012,Fractional logistic,Extra Trees,-7.133808714482769,-7.418387729265784,-6.622652107656752,5,10000
+expanded_grid,2012,Fractional logistic,Histogram gradient boosting,-7.815708748487826,-10.645464448470232,-6.247616623755816,5,10000
+expanded_grid,2012,Fractional logistic,Logit + CatBoost residual,-0.14253701233911098,-0.37851137809909874,0.21347213084836625,5,10000
+expanded_grid,2012,Fractional logistic,Matched fractional logistic (C=1),-1.2975392330327988,-2.2824041493264637,-0.36453243409888536,5,10000
+expanded_grid,2012,Fractional logistic,Per-profile logit-linear,1.0244526966029741,-1.0512889141939037,3.5967432994049466,5,10000
+expanded_grid,2012,Fractional logistic,Persistence,-6.238635458954707,-6.706688886003646,-5.688491642834678,5,10000
+expanded_grid,2012,Fractional logistic,Profile-specific fractional logistic,0.3412554786310258,-0.687744552548124,1.6911925304221151,5,10000
+expanded_grid,2012,Fractional logistic,Random forest,-7.505287500481852,-7.966604887635296,-6.919326776036556,5,10000
+expanded_grid,2012,Fractional logistic,Ridge trend,-2.016806108761145,-2.702738673124789,-1.2174380603164625,5,10000
+expanded_grid,2012,Matched fractional logistic (C=1),CatBoost,-7.24213289886474,-8.49902465336106,-6.404767679293324,5,10000
+expanded_grid,2012,Matched fractional logistic (C=1),Extra Trees,-5.83626948144997,-6.578649958250205,-5.0000878427143975,5,10000
+expanded_grid,2012,Matched fractional logistic (C=1),Fractional logistic,1.2975392330327988,0.36453243409888536,2.2824041493264637,5,10000
+expanded_grid,2012,Matched fractional logistic (C=1),Histogram gradient boosting,-6.518169515455027,-8.268013339766675,-5.141678597350072,5,10000
+expanded_grid,2012,Matched fractional logistic (C=1),Logit + CatBoost residual,1.1550022206936879,0.3522101189271929,2.2275654985148394,5,10000
+expanded_grid,2012,Matched fractional logistic (C=1),Per-profile logit-linear,2.321991929635773,-0.39426661393474793,5.709083065918154,5,10000
+expanded_grid,2012,Matched fractional logistic (C=1),Persistence,-4.941096225921908,-5.871954585648515,-3.824910343467093,5,10000
+expanded_grid,2012,Matched fractional logistic (C=1),Profile-specific fractional logistic,1.6387947116638246,0.18085772612511164,3.1494498696337265,5,10000
+expanded_grid,2012,Matched fractional logistic (C=1),Random forest,-6.207748267449053,-7.117487689990748,-4.834036678455043,5,10000
+expanded_grid,2012,Matched fractional logistic (C=1),Ridge trend,-0.719266875728346,-2.1475399707090865,0.8160919332869776,5,10000
+expanded_grid,2012,Per-profile logit-linear,CatBoost,-9.564124828500512,-12.54166003740718,-6.727358540739566,5,10000
+expanded_grid,2012,Per-profile logit-linear,Extra Trees,-8.158261411085743,-10.707584466856051,-6.153279921780049,5,10000
+expanded_grid,2012,Per-profile logit-linear,Fractional logistic,-1.0244526966029741,-3.5967432994049466,1.0512889141939037,5,10000
+expanded_grid,2012,Per-profile logit-linear,Histogram gradient boosting,-8.8401614450908,-13.982862557446115,-5.265713747356902,5,10000
+expanded_grid,2012,Per-profile logit-linear,Logit + CatBoost residual,-1.166989708942085,-3.551167282223614,0.8776932022684578,5,10000
+expanded_grid,2012,Per-profile logit-linear,Matched fractional logistic (C=1),-2.321991929635773,-5.709083065918154,0.39426661393474793,5,10000
+expanded_grid,2012,Per-profile logit-linear,Persistence,-7.26308815555768,-9.657263959328393,-5.5052613029745565,5,10000
+expanded_grid,2012,Per-profile logit-linear,Profile-specific fractional logistic,-0.6831972179719483,-2.8260721234490798,0.535328061358626,5,10000
+expanded_grid,2012,Per-profile logit-linear,Random forest,-8.529740197084825,-10.576044662318271,-6.733718911256673,5,10000
+expanded_grid,2012,Per-profile logit-linear,Ridge trend,-3.041258805364119,-4.916248196503192,-1.5576890671157946,5,10000
+expanded_grid,2012,Profile-specific fractional logistic,CatBoost,-8.880927610528564,-11.173247833287633,-7.246265631390862,5,10000
+expanded_grid,2012,Profile-specific fractional logistic,Extra Trees,-7.475064193113795,-8.36533757394797,-6.647196263709242,5,10000
+expanded_grid,2012,Profile-specific fractional logistic,Fractional logistic,-0.3412554786310258,-1.6911925304221151,0.687744552548124,5,10000
+expanded_grid,2012,Profile-specific fractional logistic,Histogram gradient boosting,-8.156964227118852,-11.326497515414399,-5.805970502650126,5,10000
+expanded_grid,2012,Profile-specific fractional logistic,Logit + CatBoost residual,-0.48379249097013677,-1.6963071644279246,0.35721884747466737,5,10000
+expanded_grid,2012,Profile-specific fractional logistic,Matched fractional logistic (C=1),-1.6387947116638246,-3.1494498696337265,-0.18085772612511164,5,10000
+expanded_grid,2012,Profile-specific fractional logistic,Per-profile logit-linear,0.6831972179719483,-0.535328061358626,2.8260721234490798,5,10000
+expanded_grid,2012,Profile-specific fractional logistic,Persistence,-6.579890937585732,-7.514154529162047,-5.963227871999066,5,10000
+expanded_grid,2012,Profile-specific fractional logistic,Random forest,-7.846542979112877,-9.050651736536718,-7.114330852989666,5,10000
+expanded_grid,2012,Profile-specific fractional logistic,Ridge trend,-2.3580615873921706,-3.346333182728732,-1.807855734267708,5,10000
+expanded_grid,2017,Fractional logistic,CatBoost,-6.133409775555451,-6.753567128067406,-5.552046817004598,5,10000
+expanded_grid,2017,Fractional logistic,Extra Trees,-5.274148950858285,-6.1885071583928095,-4.210205111556512,5,10000
+expanded_grid,2017,Fractional logistic,Histogram gradient boosting,-4.561211557167248,-4.871019828126649,-4.136547542299576,5,10000
+expanded_grid,2017,Fractional logistic,Logit + CatBoost residual,0.4550836461817864,-0.07010918649517084,1.0196239367722377,5,10000
+expanded_grid,2017,Fractional logistic,Matched fractional logistic (C=1),-0.05622560748116712,-0.6586659155783057,0.37531002475811714,5,10000
+expanded_grid,2017,Fractional logistic,Per-profile logit-linear,1.3991484390740911,-0.3253463193359707,3.3117844654280733,5,10000
+expanded_grid,2017,Fractional logistic,Persistence,-3.6104813222433734,-4.1190511034070525,-3.099451214097958,5,10000
+expanded_grid,2017,Fractional logistic,Profile-specific fractional logistic,0.7320022790688427,-0.3423304936782219,1.9892992514853387,5,10000
+expanded_grid,2017,Fractional logistic,Random forest,-5.173951407312746,-6.037153654802605,-4.107622885070617,5,10000
+expanded_grid,2017,Fractional logistic,Ridge trend,-1.5298462579054126,-1.7348047278102605,-1.293123824344022,5,10000
+expanded_grid,2017,Matched fractional logistic (C=1),CatBoost,-6.077184168074284,-6.690197373676031,-5.5594808620196945,5,10000
+expanded_grid,2017,Matched fractional logistic (C=1),Extra Trees,-5.217923343377118,-6.16245145337871,-4.018689514397981,5,10000
+expanded_grid,2017,Matched fractional logistic (C=1),Fractional logistic,0.05622560748116712,-0.37531002475811714,0.6586659155783057,5,10000
+expanded_grid,2017,Matched fractional logistic (C=1),Histogram gradient boosting,-4.5049859496860805,-5.164883185232225,-3.5323429748896924,5,10000
+expanded_grid,2017,Matched fractional logistic (C=1),Logit + CatBoost residual,0.5113092536629535,-0.05740518938912498,1.1450604727388463,5,10000
+expanded_grid,2017,Matched fractional logistic (C=1),Per-profile logit-linear,1.4553740465552583,-0.22206959111509272,3.2633993928678486,5,10000
+expanded_grid,2017,Matched fractional logistic (C=1),Persistence,-3.5542557147622063,-4.1279031237961314,-2.8088756773134573,5,10000
+expanded_grid,2017,Matched fractional logistic (C=1),Profile-specific fractional logistic,0.7882278865500099,-0.3588818308743531,1.8813261782272637,5,10000
+expanded_grid,2017,Matched fractional logistic (C=1),Random forest,-5.117725799831579,-5.902373439973372,-4.323490351313097,5,10000
+expanded_grid,2017,Matched fractional logistic (C=1),Ridge trend,-1.4736206504242455,-1.9720796541575463,-0.8067418066517469,5,10000
+expanded_grid,2017,Per-profile logit-linear,CatBoost,-7.5325582146295424,-9.90402715388014,-5.300574919148117,5,10000
+expanded_grid,2017,Per-profile logit-linear,Extra Trees,-6.673297389932376,-8.11216631272423,-5.780021954041699,5,10000
+expanded_grid,2017,Per-profile logit-linear,Fractional logistic,-1.3991484390740911,-3.3117844654280733,0.3253463193359707,5,10000
+expanded_grid,2017,Per-profile logit-linear,Histogram gradient boosting,-5.960359996241339,-7.8019019217777785,-4.366529401126859,5,10000
+expanded_grid,2017,Per-profile logit-linear,Logit + CatBoost residual,-0.9440647928923047,-2.3595343820713417,0.2266300210937371,5,10000
+expanded_grid,2017,Per-profile logit-linear,Matched fractional logistic (C=1),-1.4553740465552583,-3.2633993928678486,0.22206959111509272,5,10000
+expanded_grid,2017,Per-profile logit-linear,Persistence,-5.0096297613174645,-6.458479365623457,-3.793704784071083,5,10000
+expanded_grid,2017,Per-profile logit-linear,Profile-specific fractional logistic,-0.6671461600052484,-1.347513168951957,-0.03154960783667837,5,10000
+expanded_grid,2017,Per-profile logit-linear,Random forest,-6.573099846386837,-7.56681868573218,-5.605324705469697,5,10000
+expanded_grid,2017,Per-profile logit-linear,Ridge trend,-2.9289946969795038,-4.622930575765239,-1.4381773738812744,5,10000
+expanded_grid,2017,Profile-specific fractional logistic,CatBoost,-6.865412054624294,-8.507830748167411,-5.2711213297542905,5,10000
+expanded_grid,2017,Profile-specific fractional logistic,Extra Trees,-6.006151229927127,-6.864118573596334,-5.104878305239771,5,10000
+expanded_grid,2017,Profile-specific fractional logistic,Fractional logistic,-0.7320022790688427,-1.9892992514853387,0.3423304936782219,5,10000
+expanded_grid,2017,Profile-specific fractional logistic,Histogram gradient boosting,-5.29321383623609,-6.554750519861869,-4.317342779938052,5,10000
+expanded_grid,2017,Profile-specific fractional logistic,Logit + CatBoost residual,-0.2769186328870563,-0.9910992423344851,0.26963619669292394,5,10000
+expanded_grid,2017,Profile-specific fractional logistic,Matched fractional logistic (C=1),-0.7882278865500099,-1.8813261782272637,0.3588818308743531,5,10000
+expanded_grid,2017,Profile-specific fractional logistic,Per-profile logit-linear,0.6671461600052484,0.03154960783667837,1.347513168951957,5,10000
+expanded_grid,2017,Profile-specific fractional logistic,Persistence,-4.342483601312216,-5.203928078240529,-3.76860172620397,5,10000
+expanded_grid,2017,Profile-specific fractional logistic,Random forest,-5.905953686381588,-6.387093767022376,-5.449289667968332,5,10000
+expanded_grid,2017,Profile-specific fractional logistic,Ridge trend,-2.2618485369742554,-3.3454335300377283,-1.3480518155997196,5,10000
